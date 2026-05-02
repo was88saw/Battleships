@@ -10,9 +10,7 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
-            <option value="$PROJECT_DIR$/Topics/Instant/Instant" />
-            <option value="$PROJECT_DIR$/Topics/Instant/Min and max Instant units" />
-            <option value="$PROJECT_DIR$/Topics/Instant/The Instant to a long" />
+            <option value="$PROJECT_DIR$/Battleship with Java/task" />
             <option value="$PROJECT_DIR$/util" />
           </set>
         </option>

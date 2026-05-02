@@ -13,9 +13,8 @@ buildscript {
   }
 }
 
-
 static String sanitizeName(String name) {
-      return name.replaceAll("[ /\\\\:<>\"?*|()]", "_").replaceAll("(^[.]+)|([.]+\$)", "")
+  return name.replaceAll("[ /\\\\:<>\"?*|()]", "_").replaceAll("(^[.]+)|([.]+\$)", "")
 }
 
 rootProject.projectDir.eachDirRecurse {
