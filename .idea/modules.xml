@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Battleship_with_Java.iml" filepath="$PROJECT_DIR$/.idea/modules/Battleship_with_Java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Topics/Instant/Instant/Battleship_with_Java.Topics-Instant-Instant.iml" filepath="$PROJECT_DIR$/.idea/modules/Topics/Instant/Instant/Battleship_with_Java.Topics-Instant-Instant.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Topics/Instant/Instant/Battleship_with_Java.Topics-Instant-Instant.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Topics/Instant/Instant/Battleship_with_Java.Topics-Instant-Instant.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Topics/Instant/Instant/Battleship_with_Java.Topics-Instant-Instant.test.iml" filepath="$PROJECT_DIR$/.idea/modules/Topics/Instant/Instant/Battleship_with_Java.Topics-Instant-Instant.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Topics/Instant/Min and max Instant units/Battleship_with_Java.Topics-Instant-Min_and_max_Instant_units.iml" filepath="$PROJECT_DIR$/.idea/modules/Topics/Instant/Min and max Instant units/Battleship_with_Java.Topics-Instant-Min_and_max_Instant_units.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Topics/Instant/Min and max Instant units/Battleship_with_Java.Topics-Instant-Min_and_max_Instant_units.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Topics/Instant/Min and max Instant units/Battleship_with_Java.Topics-Instant-Min_and_max_Instant_units.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Topics/Instant/Min and max Instant units/Battleship_with_Java.Topics-Instant-Min_and_max_Instant_units.test.iml" filepath="$PROJECT_DIR$/.idea/modules/Topics/Instant/Min and max Instant units/Battleship_with_Java.Topics-Instant-Min_and_max_Instant_units.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Topics/Instant/The Instant to a long/Battleship_with_Java.Topics-Instant-The_Instant_to_a_long.iml" filepath="$PROJECT_DIR$/.idea/modules/Topics/Instant/The Instant to a long/Battleship_with_Java.Topics-Instant-The_Instant_to_a_long.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Topics/Instant/The Instant to a long/Battleship_with_Java.Topics-Instant-The_Instant_to_a_long.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Topics/Instant/The Instant to a long/Battleship_with_Java.Topics-Instant-The_Instant_to_a_long.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Topics/Instant/The Instant to a long/Battleship_with_Java.Topics-Instant-The_Instant_to_a_long.test.iml" filepath="$PROJECT_DIR$/.idea/modules/Topics/Instant/The Instant to a long/Battleship_with_Java.Topics-Instant-The_Instant_to_a_long.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/util/Battleship_with_Java.util.iml" filepath="$PROJECT_DIR$/.idea/modules/util/Battleship_with_Java.util.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/util/Battleship_with_Java.util.main.iml" filepath="$PROJECT_DIR$/.idea/modules/util/Battleship_with_Java.util.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/util/Battleship_with_Java.util.test.iml" filepath="$PROJECT_DIR$/.idea/modules/util/Battleship_with_Java.util.test.iml" />
+    </modules>
+  </component>
+</project>
